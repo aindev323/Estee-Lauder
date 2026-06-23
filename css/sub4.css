@@ -1,0 +1,133 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css');
+
+*,*::after,*::before {
+	box-sizing:border-box;
+}
+body{
+	font-family: "Pretendard Variable", Pretendard, sans-serif;
+}
+a {
+	text-decoration:none;
+}
+#header {
+	width:100%;
+	border-bottom:1px solid lightgrey;
+	padding:20px;
+}
+.head {
+	display:flex;
+	width:90%;
+	justify-content:center;
+	margin:0 auto;
+}
+.head a {
+	font-weight:bold;
+	font-size:1.2rem;
+	margin-right:50px;
+}
+.account {
+	border-right:1px solid lightgray;
+}
+.account a {
+	color:#040A2B;
+}
+.bag a {
+	color:#AFAFAF;
+	margin-right:0;
+	margin-left:50px;
+}
+.back a {
+	margin-right:30px;
+}
+.back a img {
+	position:absolute;
+	left:30px;
+}
+#section {
+	width:100%;
+	padding-bottom:50px;
+}
+.box {
+	width:90%;
+	text-align:center;
+	padding-top:50px;
+	margin:0 auto;
+}
+.txt1 {
+	font-size:2.3em;
+	font-weight:bold;
+	color:#040A2B;
+}
+.txt2 {
+	font-size:0.8rem;
+	font-weight:bold;
+	color:#AFAFAF;
+	letter-spacing:0.3px;
+}
+.box li {
+	padding-top:30px;
+}
+.sns {
+	display:flex;
+	justify-content:center;
+	width:80%;
+	margin:0 auto;
+}
+.sns li {
+	margin-right:5%;
+	width: 150px;
+}
+.sns li img{
+	width: 100%;
+}
+.sns li:last-child {
+	margin-right:0;
+}
+input {
+	background:none;
+	border:none;
+	border-bottom:1px solid #AFAFAF;
+	opacity:0.5;
+	font-weight:bold;
+	width:60%;
+	padding-bottom:10px;
+	padding-left:10px;
+	outline:none;
+}
+.id {
+	margin-top:50px;
+	margin-bottom:10px;
+}
+.pwd {
+	margin-bottom:50px;
+}
+button {
+	background:#040A2B;
+	color:#fff;
+	border:none;
+	display:block;
+	margin:10px auto;
+	cursor:pointer;
+	font-size: 1rem;
+	border-radius: 15px;
+}
+.login {
+	width: 200px;
+	padding: 8px 0;
+	margin-bottom:20px;
+}
+.join {
+	width: 200px;
+	padding: 8px 0;
+	margin-bottom:20px;
+}
+.search {
+	background:none;
+	color:#AFAFAF;
+	font-size:0.8rem;
+	font-weight:bold;
+	padding:5px 20px;
+	border:none;
+	border-bottom:1px solid lightgray;
+	border-radius: none;
+}

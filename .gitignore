@@ -1,0 +1,30 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Node (혹시 사용 시 대비)
+node_modules/
+
+# Environment files (PHP / config)
+.env
+.env.local
+.env.*.local
+
+# Upload files (있다면)
+uploads/
+uploads/**
+
+# Cache
+cache/
+tmp/
+
+# Mac system files
+.AppleDouble
+.LSOverride

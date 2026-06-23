@@ -1,0 +1,102 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css');
+
+a {outline:0; text-decoration:none;}
+.search-modal{
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 999;
+}
+.search-modal .search{
+    display: block;
+    height: 100%;
+    margin-top: 15px;
+    margin-right:15px;
+    text-align: center;
+    cursor: pointer;
+}
+.search-modal{
+    display: none;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    background: #fff;
+    z-index: 99999;
+}
+.search-form{
+    padding: 0 15px;
+    position:absolute;
+    top:30%;
+    left:50%;
+    transform: translate(-50%,-30%);
+    width: 70%;
+    margin: 0 auto;
+    text-align: center;
+}
+.search-form input{
+    font-size: 1.5rem;
+    border: none;
+    border-bottom: 1px solid #333;
+    color: gray;outline:none;width: 80%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 50px;
+    padding-left: 10px;
+    font-size: 1rem;
+}
+.search-icon{
+    background: none;
+    border: none;
+    position: absolute;
+    bottom: 0;
+    right: 50px;
+    cursor: pointer;
+    width: 40px;
+}
+.search-icon img{
+    width: 100%;
+}
+.search-cross{
+    position: absolute;
+    width: 25px;
+    text-align: center;
+    border-radius: 50%;
+    padding-top: 7px;
+    top: 5%;
+    right: 10%;
+    cursor: pointer;
+}
+.search-cross img{
+    width: 100%;
+}
+.search-logo{
+    width: 200px;
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translate(-50%,-10%);
+}
+.search-logo img{
+    width: 100%;
+}
+.search-modal ul{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-size: 1.3rem;
+}
+.search-modal ul li a{
+    font-weight: normal;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.search-modal ul li:first-child{
+    padding-bottom: 10px;
+}
+.search-modal ul li:first-child a{
+    font-size: 1.2rem;
+    font-weight: bold;
+}
